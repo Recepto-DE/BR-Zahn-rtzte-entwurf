@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<!-- saved from url=(0062)file:///Users/shanks/Downloads/br-zahnaerzte_1.html#leistungen -->
+<html lang="de"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BR Zahnärzte – Bastian Rötzel &amp; Dr. Peter Bechler · Hanau</title>
+<meta name="description" content="Bastian Rötzel Zahnärzte Hanau – ganzheitliche Zahnheilkunde: Parodontologie, Implantologie, Umweltzahnmedizin, Prophylaxe, Ästhetik &amp; Materialaustestung.">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./BR Zahnärzte – Bastian Rötzel &amp; Dr. Peter Bechler · Hanau_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --brand:      #0076b6;
+    --brand-dk:   #005a8c;
+    --brand-dp:   #00405f;
+    --brand-lt:   #2b9fd9;
+    --brand-soft: #e6f3fa;
+    --brand-tint: #f3f9fc;
+    --cyan:       #34c0e8;
+    --ink:        #15303f;
+    --ink-soft:   #4a6573;
+    --muted:      #8aa1ad;
+    --bg:         #ffffff;
+    --bg-soft:    #f4f9fc;
+    --line:       rgba(0,64,95,0.1);
+    --line-soft:  rgba(0,64,95,0.06);
+    --gold:       #d8b367;
+  }
+  *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink-soft);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    line-height: 1.75;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,h2,h3 { font-family:'Fraunces', serif; color:var(--ink); font-weight:500; line-height:1.1; }
+  .serif-i { font-style:italic; }
+
+  .container { max-width:1140px; margin:0 auto; padding:0 2rem; }
+  section { padding:7rem 0; position:relative; }
+
+  .eyebrow {
+    display:inline-flex; align-items:center; gap:0.7rem;
+    font-family:'Outfit',sans-serif; font-weight:600;
+    text-transform:uppercase; letter-spacing:0.2em; font-size:0.72rem;
+    color: var(--brand);
+  }
+  .eyebrow::before { content:''; width:26px; height:2px; background:var(--cyan); }
+
+  /* ── TOP BAR ── */
+  .topbar { background: var(--brand-dp); color:rgba(255,255,255,0.85); font-size:0.84rem; padding:0.5rem 0; }
+  .topbar .container { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+  .topbar a { color:rgba(255,255,255,0.9); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; }
+  .topbar a:hover { color:var(--cyan); }
+  .topbar svg { width:13px; height:13px; stroke:var(--cyan); fill:none; stroke-width:2; }
+  .topbar-right { display:flex; gap:1.4rem; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top:0; z-index:100;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(14px);
+    border-bottom:1px solid var(--line-soft);
+    padding:0.8rem 0;
+  }
+  nav .container { display:flex; align-items:center; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:0.8rem; text-decoration:none; }
+  .brand-logo { height:46px; width:auto; display:block; border-radius:6px; }
+  .brand-name { font-family:'Fraunces',serif; font-weight:600; font-size:1.15rem; color:var(--ink); line-height:1.05; }
+  .brand-name small { display:block; font-family:'Outfit',sans-serif; font-weight:500; font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); }
+  .nav-links { display:flex; gap:1.9rem; list-style:none; align-items:center; }
+  .nav-links a { font-size:0.9rem; color:var(--ink-soft); text-decoration:none; font-weight:400; transition:color 0.2s; position:relative; }
+  .nav-links a:not(.nav-cta)::after { content:''; position:absolute; bottom:-5px; left:0; width:0; height:2px; background:var(--brand); transition:width 0.25s; }
+  .nav-links a:not(.nav-cta):hover::after { width:100%; }
+  .nav-links a:hover { color:var(--brand); }
+  .nav-cta { background:var(--brand); color:#fff !important; padding:0.55rem 1.3rem; border-radius:100px; display:inline-flex; align-items:center; gap:0.45rem; transition:all 0.2s !important; }
+  .nav-cta:hover { background:var(--brand-dk); transform:translateY(-1px); }
+  .nav-cta svg { width:14px; height:14px; }
+
+  /* ── HERO ── */
+  #hero { position:relative; padding:7rem 0 8rem; overflow:hidden; background:var(--brand-tint); }
+  .hero-shape { position:absolute; top:-15%; right:-10%; width:55%; height:130%; background:linear-gradient(160deg, var(--brand-soft), #fff); border-radius:0 0 0 45%; z-index:0; }
+  .hero-blob { position:absolute; bottom:-20%; right:5%; width:340px; height:340px; border-radius:50%; background:radial-gradient(circle, rgba(52,192,232,0.12), transparent 70%); z-index:0; }
+  .hero-grid { position:relative; z-index:1; display:grid; grid-template-columns:1.1fr 0.9fr; gap:4rem; align-items:center; }
+  .hero-content { animation: fadeUp 0.9s both; }
+  .hero-content .eyebrow { margin-bottom:1.8rem; }
+  #hero h1 { font-size:clamp(2.8rem,6vw,4.6rem); margin-bottom:1.5rem; letter-spacing:-0.01em; }
+  #hero h1 .serif-i { color:var(--brand); }
+  .hero-lead { font-size:1.15rem; max-width:480px; margin-bottom:2.4rem; color:var(--ink-soft); }
+  .hero-actions { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; }
+  .btn { display:inline-flex; align-items:center; gap:0.55rem; padding:0.95rem 1.9rem; border-radius:100px; font-family:'Outfit',sans-serif; font-weight:500; font-size:0.95rem; text-decoration:none; cursor:pointer; transition:all 0.22s; border:none; }
+  .btn-primary { background:var(--brand); color:#fff; }
+  .btn-primary:hover { background:var(--brand-dk); transform:translateY(-2px); box-shadow:0 12px 30px rgba(0,118,182,0.25); }
+  .btn-text { color:var(--ink); font-weight:400; }
+  .btn-text svg { width:16px; height:16px; transition:transform 0.2s; }
+  .btn-text:hover svg { transform:translateX(4px); }
+  .btn svg { width:17px; height:17px; }
+
+  .hero-card { position:relative; background:#fff; border-radius:24px; padding:2.5rem; box-shadow:0 30px 70px rgba(0,64,95,0.12); animation: fadeUp 0.9s 0.15s both; }
+  .hero-card-badge { position:absolute; top:-16px; right:24px; background:var(--cyan); color:#fff; padding:0.45rem 1.1rem; border-radius:100px; font-family:'Outfit',sans-serif; font-weight:600; font-size:0.72rem; letter-spacing:0.04em; box-shadow:0 8px 20px rgba(52,192,232,0.35); }
+  .hero-card-quote { font-family:'Fraunces',serif; font-style:italic; font-size:1.2rem; line-height:1.5; color:var(--ink); margin-bottom:1.5rem; }
+  .hero-card-author { display:flex; align-items:center; gap:0.9rem; }
+  .hero-card-avatar { width:48px; height:48px; border-radius:50%; background:var(--brand-soft); color:var(--brand); display:flex; align-items:center; justify-content:center; font-family:'Fraunces',serif; font-weight:600; font-size:1.1rem; flex-shrink:0; }
+  .hero-card-name { font-weight:500; color:var(--ink); font-size:0.95rem; }
+  .hero-card-role { font-size:0.8rem; color:var(--muted); }
+
+  @keyframes fadeUp { from{opacity:0; transform:translateY(30px);} to{opacity:1; transform:translateY(0);} }
+
+  /* ── ANNOUNCE ── */
+  .announce { background:var(--brand-dk); color:#fff; text-align:center; padding:1rem 2rem; font-size:0.92rem; display:flex; align-items:center; justify-content:center; gap:0.7rem; flex-wrap:wrap; }
+  .announce strong { font-weight:600; }
+  .announce svg { width:17px; height:17px; flex-shrink:0; stroke:var(--cyan); fill:none; stroke-width:2; }
+
+  /* ── WELCOME ── */
+  #praxis { background:var(--bg); }
+  .welcome-grid { display:grid; grid-template-columns:0.85fr 1.15fr; gap:4.5rem; align-items:center; }
+  .welcome-visual { aspect-ratio:4/5; border-radius:24px; background:linear-gradient(160deg, var(--brand-soft), var(--bg-soft)); position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+  .welcome-visual::after { content:''; position:absolute; inset:16px; border:1px solid rgba(0,118,182,0.18); border-radius:16px; }
+  .welcome-tooth { width:42%; height:42%; fill:none; stroke:var(--brand); stroke-width:1; opacity:0.55; }
+  .welcome-text h2 { font-size:clamp(2rem,4vw,2.9rem); margin:1.2rem 0 1.5rem; }
+  .welcome-text h2 .serif-i { color:var(--brand); }
+  .welcome-text p { margin-bottom:1.2rem; }
+  .welcome-sign { font-family:'Fraunces',serif; font-style:italic; font-size:1.1rem; color:var(--brand-dk); margin-top:1.5rem; }
+  .welcome-feats { display:flex; gap:2rem; margin-top:2rem; flex-wrap:wrap; }
+  .welcome-feat strong { font-family:'Fraunces',serif; font-size:2.2rem; color:var(--brand); display:block; line-height:1; }
+  .welcome-feat span { font-size:0.82rem; color:var(--muted); }
+
+  /* ── KONZEPT ── */
+  #konzept { background:var(--brand-dp); color:rgba(255,255,255,0.85); position:relative; overflow:hidden; }
+  #konzept::before { content:''; position:absolute; top:-120px; right:-100px; width:400px; height:400px; border-radius:50%; background:radial-gradient(circle, rgba(52,192,232,0.15), transparent 70%); }
+  .konzept-inner { position:relative; z-index:1; }
+  #konzept .eyebrow { color:var(--cyan); }
+  #konzept .eyebrow::before { background:var(--cyan); }
+  #konzept h2 { color:#fff; font-size:clamp(2rem,4.5vw,3rem); margin:1.2rem 0 1.2rem; max-width:680px; }
+  #konzept h2 .serif-i { color:var(--cyan); }
+  #konzept .konzept-lead { color:rgba(255,255,255,0.8); max-width:640px; margin-bottom:3.5rem; font-size:1.08rem; }
+  .konzept-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem; }
+  .konzept-card { background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:16px; padding:2rem; transition:background 0.25s, transform 0.25s; }
+  .konzept-card:hover { background:rgba(255,255,255,0.1); transform:translateY(-5px); }
+  .konzept-ic { width:50px; height:50px; border-radius:13px; background:rgba(52,192,232,0.18); display:flex; align-items:center; justify-content:center; margin-bottom:1.2rem; }
+  .konzept-ic svg { width:25px; height:25px; stroke:var(--cyan); fill:none; stroke-width:1.6; }
+  .konzept-card h3 { color:#fff; font-size:1.3rem; margin-bottom:0.5rem; }
+  .konzept-card p { font-size:0.9rem; color:rgba(255,255,255,0.72); line-height:1.6; }
+
+  /* ── LEISTUNGEN ── */
+  #leistungen { background:var(--bg-soft); }
+  .section-head { text-align:center; max-width:640px; margin:0 auto 4rem; }
+  .section-head .eyebrow { justify-content:center; }
+  .section-head .eyebrow::after { content:''; width:26px; height:2px; background:var(--cyan); }
+  .section-head h2 { font-size:clamp(2rem,4.5vw,3rem); margin:1.2rem 0 1rem; }
+  .section-head h2 .serif-i { color:var(--brand); }
+  .section-head p { color:var(--ink-soft); }
+  .svc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; }
+  .svc-card { background:#fff; border-radius:20px; padding:2.2rem; transition:transform 0.28s, box-shadow 0.28s; border:1px solid transparent; position:relative; overflow:hidden; }
+  .svc-card::before { content:''; position:absolute; top:0; left:0; width:100%; height:3px; background:linear-gradient(90deg,var(--brand),var(--cyan)); transform:scaleX(0); transform-origin:left; transition:transform 0.3s; }
+  .svc-card:hover { transform:translateY(-6px); box-shadow:0 24px 48px rgba(0,64,95,0.1); }
+  .svc-card:hover::before { transform:scaleX(1); }
+  .svc-ic { width:56px; height:56px; background:var(--brand-soft); border-radius:15px; display:flex; align-items:center; justify-content:center; margin-bottom:1.4rem; }
+  .svc-ic svg { width:28px; height:28px; stroke:var(--brand); fill:none; stroke-width:1.5; }
+  .svc-card h3 { font-size:1.35rem; margin-bottom:0.6rem; }
+  .svc-card p { font-size:0.9rem; line-height:1.6; color:var(--ink-soft); }
+
+  /* ── PROPHYLAXE ── */
+  #prophylaxe { background:var(--bg); }
+  .proph-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:4.5rem; align-items:center; }
+  .proph-text h2 { font-size:clamp(2rem,4vw,2.9rem); margin:1.2rem 0 1.4rem; }
+  .proph-text h2 .serif-i { color:var(--brand); }
+  .proph-text p { margin-bottom:1.3rem; }
+  .proph-list { background:var(--brand-tint); border:1px solid var(--line-soft); border-radius:20px; padding:2.2rem; }
+  .proph-list h3 { font-size:1.3rem; margin-bottom:1.3rem; }
+  .proph-list ul { list-style:none; display:flex; flex-direction:column; gap:1rem; }
+  .proph-list li { display:flex; align-items:flex-start; gap:0.9rem; font-size:0.98rem; color:var(--ink); }
+  .proph-list li svg { width:22px; height:22px; stroke:var(--brand); fill:none; stroke-width:2; flex-shrink:0; margin-top:2px; }
+
+  /* ── UMWELT ── */
+  #umwelt { background:linear-gradient(160deg, var(--brand), var(--brand-dk)); color:rgba(255,255,255,0.9); position:relative; overflow:hidden; }
+  #umwelt .leaf { position:absolute; top:-50px; right:-50px; width:340px; height:340px; opacity:0.08; stroke:#fff; fill:none; stroke-width:0.6; }
+  .umwelt-grid { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; position:relative; z-index:1; }
+  #umwelt .eyebrow { color:#fff; }
+  #umwelt .eyebrow::before { background:var(--cyan); }
+  #umwelt h2 { color:#fff; font-size:clamp(2rem,4vw,2.9rem); margin:1.2rem 0 1.5rem; }
+  #umwelt p { color:rgba(255,255,255,0.85); margin-bottom:1.2rem; }
+  .umwelt-points { list-style:none; display:flex; flex-direction:column; gap:1.2rem; }
+  .umwelt-point { display:flex; gap:1rem; align-items:flex-start; }
+  .umwelt-point-ic { width:42px; height:42px; flex-shrink:0; background:rgba(255,255,255,0.12); border-radius:11px; display:flex; align-items:center; justify-content:center; }
+  .umwelt-point-ic svg { width:20px; height:20px; stroke:#fff; fill:none; stroke-width:1.8; }
+  .umwelt-point h4 { color:#fff; font-family:'Outfit',sans-serif; font-weight:600; font-size:1rem; margin-bottom:0.2rem; }
+  .umwelt-point p { font-size:0.88rem; margin:0; color:rgba(255,255,255,0.75); }
+
+  /* ── KONTAKT ── */
+  #kontakt { background:var(--bg); }
+  .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; }
+  .contact-info h2 { font-size:clamp(2rem,4vw,2.9rem); margin:1.2rem 0 1.5rem; }
+  .contact-info h2 .serif-i { color:var(--brand); }
+  .contact-info > p { margin-bottom:2.5rem; max-width:420px; }
+  .contact-row { display:flex; align-items:flex-start; gap:1.1rem; margin-bottom:1.6rem; }
+  .contact-ic { width:46px; height:46px; flex-shrink:0; background:var(--brand-soft); border-radius:12px; display:flex; align-items:center; justify-content:center; }
+  .contact-ic svg { width:20px; height:20px; stroke:var(--brand); fill:none; stroke-width:1.7; }
+  .contact-label { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); font-family:'Outfit',sans-serif; font-weight:600; }
+  .contact-val { font-size:1.02rem; color:var(--ink); margin-top:0.1rem; }
+  .contact-val a { color:var(--brand); text-decoration:none; }
+  .contact-val a:hover { text-decoration:underline; }
+  .contact-side { display:flex; flex-direction:column; gap:1.5rem; }
+  .contact-map { border-radius:20px; overflow:hidden; border:1px solid var(--line-soft); box-shadow:0 20px 44px rgba(0,64,95,0.08); flex:1; min-height:280px; }
+  .contact-map iframe { width:100%; height:100%; min-height:280px; border:none; }
+  .hours { background:var(--brand-tint); border:1px solid var(--line-soft); border-radius:16px; padding:1.6rem 1.8rem; }
+  .hours h4 { font-family:'Outfit',sans-serif; font-weight:600; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted); margin-bottom:1rem; }
+  .hours-row { display:flex; justify-content:space-between; font-size:0.92rem; padding:0.35rem 0; }
+  .hours-row span:first-child { color:var(--ink-soft); }
+  .hours-row span:last-child { color:var(--ink); }
+
+  /* ── FOOTER ── */
+  footer { background:var(--brand-dp); color:rgba(255,255,255,0.65); padding:4rem 0 2rem; }
+  .footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:3rem; margin-bottom:3rem; }
+  .footer-brand { display:flex; align-items:center; gap:0.8rem; margin-bottom:1.2rem; }
+  .footer-logo { height:48px; width:auto; border-radius:6px; }
+  .footer-brand-text { font-family:'Fraunces',serif; font-size:1.2rem; color:#fff; }
+  footer p { font-size:0.9rem; line-height:1.7; }
+  .footer-col h5 { font-family:'Outfit',sans-serif; color:#fff; font-weight:600; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.12em; margin-bottom:1rem; }
+  .footer-col a { display:block; color:rgba(255,255,255,0.65); text-decoration:none; font-size:0.9rem; padding:0.25rem 0; transition:color 0.2s; }
+  .footer-col a:hover { color:var(--cyan); }
+  .footer-bottom { border-top:1px solid rgba(255,255,255,0.12); padding-top:1.8rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:0.8rem; }
+  .footer-bottom a { color:rgba(255,255,255,0.65); text-decoration:none; }
+  .footer-bottom a:hover { color:var(--cyan); }
+
+  .reveal { opacity:0; transform:translateY(28px); transition:opacity 0.7s, transform 0.7s; }
+  .reveal.visible { opacity:1; transform:translateY(0); }
+  .rd1{transition-delay:0.08s;} .rd2{transition-delay:0.16s;} .rd3{transition-delay:0.24s;} .rd4{transition-delay:0.32s;}
+
+  @media (max-width:900px) {
+    .nav-links { display:none; }
+    .hero-grid, .welcome-grid, .proph-grid, .umwelt-grid, .contact-grid { grid-template-columns:1fr; gap:3rem; }
+    .hero-shape, .hero-blob { display:none; }
+    .container { padding:0 1.25rem; }
+    section { padding:4.5rem 0; }
+    #hero { padding:4rem 0 5rem; }
+    .hero-actions { width:100%; }
+    .hero-actions .btn-primary { flex:1; justify-content:center; }
+    .footer-grid { grid-template-columns:1fr; gap:2.5rem; }
+    .topbar .container { justify-content:center; text-align:center; }
+  }
+  @media (max-width:400px) { .hero-actions { flex-direction:column; } .hero-actions .btn { width:100%; justify-content:center; } }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <span>Ganzheitliche Zahnheilkunde · Hanau-Wolfgang</span>
+    <div class="topbar-right">
+      <a href="tel:06181571150"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12.1 19.8 19.8 0 011.61 3.5 2 2 0 013.6 1.32h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 9a16 16 0 006.06 6.06l1.75-1.75a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>06181 571150</a>
+      <a href="mailto:info@br-zahnaerzte.de"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>info@br-zahnaerzte.de</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="container">
+    <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#hero" class="brand">
+      <img class="brand-logo" src="data:image/png;base64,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" alt="BR Zahnärzte Logo">
+      <div class="brand-name">Bastian Rötzel<small>Zahnärzte · Hanau</small></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#praxis">Praxis</a></li>
+      <li><a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#konzept">Konzept</a></li>
+      <li><a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#leistungen">Leistungen</a></li>
+      <li><a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#umwelt">Umweltzahnmedizin</a></li>
+      <li><a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#kontakt" class="nav-cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12.1 19.8 19.8 0 011.61 3.5 2 2 0 013.6 1.32h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 9a16 16 0 006.06 6.06l1.75-1.75a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-shape"></div>
+  <div class="hero-blob"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="eyebrow">Zahnheilkunde mit Weitblick</div>
+        <h1>Nachhaltig schöne und <span class="serif-i">gesunde Zähne</span></h1>
+        <p class="hero-lead">Herzlich willkommen bei den Zahnärzten Bastian Rötzel und Dr. Peter Bechler. Wir betreuen Sie persönlich, individuell und mit einem ganzheitlichen Blick auf Ihre Gesundheit.</p>
+        <div class="hero-actions">
+          <a href="tel:06181571150" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12.1 19.8 19.8 0 011.61 3.5 2 2 0 013.6 1.32h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 9a16 16 0 006.06 6.06l1.75-1.75a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>Termin anfragen</a>
+          <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#leistungen" class="btn btn-text">Unsere Leistungen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-badge">Praxis-Inhaber</div>
+        <p class="hero-card-quote">„Wir möchten unseren Patienten die jeweils beste Behandlung zukommen lassen, um unseren Beitrag zu ihrer langfristigen Gesundheit zu leisten.“</p>
+        <div class="hero-card-author">
+          <div class="hero-card-avatar">BR</div>
+          <div>
+            <div class="hero-card-name">Bastian Rötzel</div>
+            <div class="hero-card-role">Zahnarzt &amp; Praxis-Inhaber</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOUNCE -->
+<div class="announce">
+  <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+  <span><strong>Wir sind umgezogen!</strong> Sie finden uns jetzt im ArgonnerMarkt in Hanau-Wolfgang, über dem Deichmann · Grashüpferweg 2</span>
+</div>
+
+<!-- PRAXIS / WELCOME -->
+<section id="praxis">
+  <div class="container">
+    <div class="welcome-grid">
+      <div class="welcome-visual reveal visible">
+        <svg class="welcome-tooth" viewBox="0 0 24 24"><path d="M12 5.5c-1.5-2-4-2.5-5.5-1.5C4.5 5.5 4 8 5 11c.8 2.4 1.2 5 1.8 7 .4 1.4 1.7 1.6 2.2.3.4-1 .6-2.3 1-3.3.3-.8 1.2-.8 1.5 0 .4 1 .6 2.3 1 3.3.5 1.3 1.8 1.1 2.2-.3.6-2 1-4.6 1.8-7 1-3 .5-5.5-1.5-7C16.5 3 14 3.5 12.5 5.5"></path></svg>
+      </div>
+      <div class="welcome-text reveal rd1 visible">
+        <div class="eyebrow">Über unsere Praxis</div>
+        <h2>Persönlich, individuell und immer auf dem <span class="serif-i">neuesten Stand</span></h2>
+        <p>Verschaffen Sie sich einen ersten Überblick über unsere Praxis, unser Team und unsere Leistungen. Für Ihr konkretes Anliegen erreichen Sie uns telefonisch oder per Mail – wir freuen uns auf Ihre Kontaktaufnahme.</p>
+        <p>Um unserem fachlichen Anspruch gerecht zu werden, bilden wir uns kontinuierlich weiter. Unsere Mitarbeiterinnen und Mitarbeiter sind engagiert, freundlich und haben immer ein offenes Ohr für Ihre Anliegen.</p>
+        <div class="welcome-feats">
+          <div class="welcome-feat"><strong>2</strong><span>erfahrene Zahnärzte</span></div>
+          <div class="welcome-feat"><strong>100%</strong><span>ganzheitlicher Ansatz</span></div>
+          <div class="welcome-feat"><strong>6</strong><span>Fachbereiche</span></div>
+        </div>
+        <p class="welcome-sign">— Bastian Rötzel &amp; Dr. Peter Bechler</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONZEPT -->
+<section id="konzept">
+  <div class="container konzept-inner">
+    <div class="reveal visible">
+      <div class="eyebrow">Unser Praxiskonzept</div>
+      <h2>Wir nehmen uns <span class="serif-i">Zeit</span> für Ihre Gesundheit</h2>
+      <p class="konzept-lead">Beginnend bei einer ausführlichen Untersuchung und Diagnose erstellen wir ein individuelles Behandlungskonzept und betreuen Sie bis zur Nachuntersuchung und weiterführenden Prophylaxe-Behandlung. Wir sehen den Patienten als Ganzes – nur unter Berücksichtigung möglichst vieler Faktoren finden wir die Ursachen einer Erkrankung.</p>
+    </div>
+    <div class="konzept-grid">
+      <div class="konzept-card reveal visible"><div class="konzept-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div><h3>Diagnose</h3><p>Ausführliche Untersuchung als Basis jeder Behandlung.</p></div>
+      <div class="konzept-card reveal rd1 visible"><div class="konzept-ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path></svg></div><h3>Individueller Plan</h3><p>Ein Behandlungskonzept, abgestimmt auf Sie.</p></div>
+      <div class="konzept-card reveal rd2 visible"><div class="konzept-ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-4 12.7c.6.5 1 1.3 1 2.1h6c0-.8.4-1.6 1-2.1A7 7 0 0012 2z"></path><path d="M9 18h6M10 22h4"></path></svg></div><h3>Ganzheitlich</h3><p>Der Blick aufs Ganze – nicht nur auf den Mundraum.</p></div>
+      <div class="konzept-card reveal rd3 visible"><div class="konzept-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></div><h3>Nachsorge</h3><p>Betreuung bis zur Nachuntersuchung und Prophylaxe.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section id="leistungen">
+  <div class="container">
+    <div class="section-head reveal visible">
+      <div class="eyebrow">Unsere Leistungen</div>
+      <h2>Zahnheilkunde in ihrer <span class="serif-i">ganzen Breite</span></h2>
+      <p>Unsere Behandlungen sind so individuell wie Ihre Zähne. Entsprechend Ihrer Anforderungen und Möglichkeiten stimmen wir unser Behandlungskonzept auf Sie ab – bei uns sind Sie in guten Händen.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal visible"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 2C9 2 7 4 7 7c0 2 1 3 1 5s-1 5 0 7 2 2 2 0 0-4 2-4 2 2 2 4 1 2 2 0 1-5 0-7 1-3 1-5c0-3-2-5-5-5z"></path></svg></div><h3>Parodontologie</h3><p>Behandlung des Zahnhalteapparats zur langfristigen Erhaltung Ihrer natürlichen Zähne.</p></div>
+      <div class="svc-card reveal rd1 visible"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 2C9 2 7 4 7 7c0 2 1 3 1 5s-1 5 0 7 2 2 2 0 0-4 2-4 2 2 2 4 1 2 2 0 1-5 0-7 1-3 1-5c0-3-2-5-5-5z"></path><line x1="12" y1="2" x2="12" y2="22"></line></svg></div><h3>Zahnerhalt &amp; -ersatz</h3><p>Vom schonenden Zahnerhalt bis zu hochwertigem, passgenauem Zahnersatz.</p></div>
+      <div class="svc-card reveal rd2 visible"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 22V12"></path><path d="M12 12c0-3 2-5 2-8a4 4 0 00-8 0c0 3 2 5 2 8"></path><circle cx="12" cy="12" r="2"></circle></svg></div><h3>Implantologie</h3><p>Feste, natürlich wirkende Zahnimplantate als dauerhafter Ersatz fehlender Zähne.</p></div>
+      <div class="svc-card reveal rd3 visible"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z"></path><circle cx="18" cy="18" r="2"></circle></svg></div><h3>Ästhetik</h3><p>Für ein strahlendes, harmonisches Lächeln – natürlich schön und individuell abgestimmt.</p></div>
+      <div class="svc-card reveal rd1 visible"><div class="svc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><h3>Prophylaxe</h3><p>Professionelle Zahnreinigung und Vorsorge – damit Probleme gar nicht erst entstehen.</p></div>
+      <div class="svc-card reveal rd2 visible"><div class="svc-ic"><svg viewBox="0 0 24 24"><path d="M10 2v6.5l-5 8A2.5 2.5 0 007 20h10a2.5 2.5 0 002-3.5l-5-8V2"></path><line x1="8" y1="2" x2="16" y2="2"></line></svg></div><h3>Materialaustestung</h3><p>Verträglichkeitsprüfung von Materialien – für Patienten mit Allergien oder Sensibilitäten.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPHYLAXE -->
+<section id="prophylaxe">
+  <div class="container">
+    <div class="proph-grid">
+      <div class="proph-text reveal visible">
+        <div class="eyebrow">Vorsorge</div>
+        <h2>Prophylaxe – die Basis <span class="serif-i">langfristiger</span> Zahngesundheit</h2>
+        <p>Vorsorge ist nicht nur effektiv, sondern die beste Methode, um schmerzhafte und kostenintensive Zahnbehandlungen zu vermeiden. Regelmäßige Untersuchungen und professionelle Zahnreinigungen bilden das Fundament.</p>
+        <p>Besonders bei Anfälligkeit für Bakterien, schwieriger Zahnstellung oder problematischer Mundflora empfehlen wir mindestens zwei Prophylaxe-Behandlungen pro Jahr. Mit gesunden Zähnen und Zahnfleisch fällt auch das Lächeln viel leichter.</p>
+      </div>
+      <div class="proph-list reveal rd1 visible">
+        <h3>Wir bieten Ihnen:</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Professionelle Zahnreinigung</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Speicheltest zur Kariesrisikobestimmung</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Parodontitisrisikotest</li>
+          <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>Parodontologische Markerkeimbestimmung</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UMWELT -->
+<section id="umwelt">
+  <svg class="leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 019.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6"></path></svg>
+  <div class="container">
+    <div class="umwelt-grid">
+      <div class="reveal visible">
+        <div class="eyebrow">Unser Schwerpunkt</div>
+        <h2>Umweltzahnmedizin – der ganzheitliche Blick</h2>
+        <p>Umweltzahnmedizin ist besonders für chronisch kranke Menschen oder Patienten mit Allergien relevant. Der Patient wird gesamtheitlich betrachtet – um Ursachen für chronische Erkrankungen oder entzündliche Reaktionen zu lokalisieren und bei der Behandlung von vornherein zu vermeiden.</p>
+        <p>Über eine ausführliche Befragung zur gesamtheitlichen Gesundheit und den bewussten Verzicht auf bedenkliche Stoffe schützen wir Sie – sowohl toxikologisch als auch immunologisch.</p>
+      </div>
+      <div class="reveal rd1 visible">
+        <ul class="umwelt-points">
+          <li class="umwelt-point"><div class="umwelt-point-ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path></svg></div><div><h4>Ganzheitliche Anamnese</h4><p>Ausführliche Befragung zu Ihrer gesamten körperlichen Gesundheit.</p></div></li>
+          <li class="umwelt-point"><div class="umwelt-point-ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div><div><h4>Verträgliche Materialien</h4><p>Vermeidung von Stoffen, die ein Gesundheitsrisiko darstellen könnten.</p></div></li>
+          <li class="umwelt-point"><div class="umwelt-point-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 2"></path></svg></div><div><h4>Allergie &amp; Chronik</h4><p>Besondere Sorgfalt für Patienten mit Allergien oder chronischen Erkrankungen.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal visible">
+        <div class="eyebrow">Kontakt &amp; Anfahrt</div>
+        <h2>Wir freuen uns <span class="serif-i">auf Sie</span></h2>
+        <p>Für Ihr konkretes Anliegen erreichen Sie uns telefonisch oder per Mail. Wir betreuen Sie persönlich und individuell.</p>
+        <div class="contact-row"><div class="contact-ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12.1 19.8 19.8 0 011.61 3.5 2 2 0 013.6 1.32h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 9a16 16 0 006.06 6.06l1.75-1.75a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg></div><div><div class="contact-label">Telefon</div><div class="contact-val"><a href="tel:06181571150">06181 571150</a></div></div></div>
+        <div class="contact-row"><div class="contact-ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12.1 19.8 19.8 0 011.61 3.5 2 2 0 013.6 1.32h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 9a16 16 0 006.06 6.06"></path></svg></div><div><div class="contact-label">Fax</div><div class="contact-val">06181 571186</div></div></div>
+        <div class="contact-row"><div class="contact-ic"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></div><div><div class="contact-label">E-Mail</div><div class="contact-val"><a href="mailto:info@br-zahnaerzte.de">info@br-zahnaerzte.de</a></div></div></div>
+        <div class="contact-row"><div class="contact-ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div><div><div class="contact-label">Adresse</div><div class="contact-val">Grashüpferweg 2, 63457 Hanau<br><span style="font-size:0.85rem;color:var(--muted)">ArgonnerMarkt Hanau-Wolfgang · über dem Deichmann</span></div></div></div>
+      </div>
+      <div class="contact-side reveal rd1 visible">
+        <div class="hours">
+          <h4>Sprechzeiten nach Vereinbarung</h4>
+          <div class="hours-row"><span>Montag – Donnerstag</span><span>08:00 – 18:00</span></div>
+          <div class="hours-row"><span>Freitag</span><span>08:00 – 14:00</span></div>
+          <div class="hours-row"><span>Termine</span><span>nach Absprache</span></div>
+        </div>
+        <div class="contact-map">
+          <iframe src="./BR Zahnärzte – Bastian Rötzel &amp; Dr. Peter Bechler · Hanau_files/embed.html" loading="lazy" title="Standort BR Zahnärzte Hanau" allowfullscreen=""></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img class="footer-logo" src="data:image/png;base64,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" alt="BR Zahnärzte Logo">
+          <div class="footer-brand-text">Bastian Rötzel Zahnärzte</div>
+        </div>
+        <p>Ganzheitliche Zahnheilkunde – Bastian Rötzel und Dr. Peter Bechler in Hanau. Für Ihre langfristige Gesundheit.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Leistungen</h5>
+        <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#leistungen">Parodontologie</a>
+        <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#leistungen">Implantologie</a>
+        <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#leistungen">Ästhetik</a>
+        <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#prophylaxe">Prophylaxe</a>
+        <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#umwelt">Umweltzahnmedizin</a>
+      </div>
+      <div class="footer-col">
+        <h5>Kontakt</h5>
+        <a href="tel:06181571150">06181 571150</a>
+        <a href="mailto:info@br-zahnaerzte.de">info@br-zahnaerzte.de</a>
+        <a href="file:///Users/shanks/Downloads/br-zahnaerzte_1.html#kontakt">Anfahrt</a>
+        <a href="http://www.br-zahnaerzte.de/impressum.htm" target="_blank" rel="noopener">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BR Zahnärzte – Bastian Rötzel und Kollegen · Grashüpferweg 2, 63457 Hanau</span>
+      <span>Landeszahnärztekammer Hessen</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((es) => {
+    es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target);} });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body></html>
